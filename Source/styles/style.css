@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css?family=Pacifico=swap");
+
+body {
+  font-family: Pacifico, serif;
+  background: linear-gradient(70deg, #3700ff 0%, #000 60%);
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: rgb(66, 18, 199);
+}
+.navbar-light .navbar-nav .nav-link.active {
+  color: chartreuse;
+}
+
+.navbar-light {
+  background-color: rgb(10, 10, 41);
+}
+img {
+  vertical-align: top;
+  margin-left: 20px;
+}
+.container-fluid {
+  padding: 0px;
+
+  margin: 0px;
+}
+p {
+  padding-left: 40px;
+}
+.navbar-toggler {
+  background-color: chartreuse;
+}
+section.container-fluid {
+  background-color: chocolate;
+}
+
+img {
+  margin-left: 0;
+}
+.sidebar {
+  color: aqua;
+  background: linear-gradient(85deg, #3700ff 0%, #000 60%);
+}
+.card {
+  background: linear-gradient(85deg, #3700ff 0%, #000 60%);
+  color: aquamarine;
+}
+.card a {
+  text-decoration: none;
+  color: aquamarine;
+}
+.card-text p, .card-title {
+  text-align: center;
+}
+.text,
+.foot {
+  color: rgb(82, 71, 236);
+  font-size: 1.5em;
+  margin: auto auto;
+}
+.col-lg-6 > p {
+  color: aquamarine;
+}
+
+footer .container-fluid {
+  background-color: rgb(192, 224, 10);
+}
+.toto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.col-lg-3.col-md-12 a,
+.ask {
+  font-size: large;
+  color: chartreuse;
+  text-decoration: none;
+}
+.ask {
+  font-size: x-large;
+  font-weight: bold;
+}
+@keyframes myAnim {
+	0%,
+	50%,
+	100% {
+		opacity: 1;
+	}
+
+	25%,
+	75% {
+		opacity: 0;
+	}
+
+}
+footer:hover {
+    animation: myAnim 1s linear 0s 1 alternate both;
+ 
+
+  
+}
+
+@media (max-width: 755px) {
+  .carousel-indicators {
+    display: none;
+  }
+}
+
